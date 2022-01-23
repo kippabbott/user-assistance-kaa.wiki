@@ -10,3 +10,5 @@ Here is my documentation.
 
 ![Audience](https://github.com/kippabbott/user-assistance-kaa/blob/main/audience.jpg)
 
+Contact [support](mailto:support@email.com) for additional help.
+
